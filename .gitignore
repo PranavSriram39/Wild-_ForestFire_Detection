@@ -1,0 +1,10 @@
+*.hdf5
+*.npy
+model/
+Dataset/
+testImages/
+testVideos/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
